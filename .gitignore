@@ -1,0 +1,22 @@
+# secrets & env
+.env
+*.env
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+ENV/
+env/
+
+# local data (vector store, cache, audio)
+.chroma/
+recommendation.mp3
+
+# streamlit
+.streamlit/
+
+# OS cruft
+.DS_Store
+Thumbs.db
